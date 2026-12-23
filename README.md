@@ -23,12 +23,12 @@
 |---|---|
 | **Asks first** | Your AI pauses and asks you on your phone before a purchase or risky action |
 | **Your rules** | Set a spending limit; everyday buys go through quietly |
-| **Stop all** | One tap stops every connected AI, free forever |
+| **Stop all** | Disconnects every connected AI. Free, always |
 | **Sealed record** | Every yes and no is kept as proof of consent |
 | **For business** | EU AI Act human-oversight checks for small companies |
 
-### About me
+### About us
 
-I'm Stephanie Camilleri, Director of **Sentinel Governance Ltd** (UK company no. 17641998), the company behind Oversia.
+We are **Sentinel Governance Ltd** (UK company no. 17641998), the company behind Oversia.
 
 📫 Contact: [support@oversia.ai](mailto:support@oversia.ai) · Licensing: [licensing@sentinelgovernance.org](mailto:licensing@sentinelgovernance.org)
